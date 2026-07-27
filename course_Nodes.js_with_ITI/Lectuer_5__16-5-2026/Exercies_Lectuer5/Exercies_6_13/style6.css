@@ -1,0 +1,36 @@
+#title{
+    color: red;
+}
+.important{
+    color: red;
+}
+.btn{
+    background-color: blue;
+}
+
+/* Exercies 9  */
+section p{
+    color: yellow;
+}
+/* Exercies  10  */
+/* h1, h2,h3{
+    color: darkblue;
+} */
+/* Exercoes 11  */
+h1{
+    color: #800080;
+    /* Exercise 15 */
+    font-size: 40px;
+}
+
+/* Exercies 12 */
+footer p {
+    color: rgb(0, 0, 255) ; 
+}
+
+/* Exercies 13  */
+body{
+    background-color: rgba(205, 209, 211, 0);
+}
+
+

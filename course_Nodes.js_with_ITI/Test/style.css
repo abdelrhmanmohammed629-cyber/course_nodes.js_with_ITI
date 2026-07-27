@@ -1,0 +1,17 @@
+.important{
+    color: blue;
+}
+img{
+    width: 250px;
+}
+a{
+    text-decoration: none;
+}
+code pre {
+    text-align: center;
+    color: green ;
+}
+footer{
+    text-align: center;
+    color: navy;
+}

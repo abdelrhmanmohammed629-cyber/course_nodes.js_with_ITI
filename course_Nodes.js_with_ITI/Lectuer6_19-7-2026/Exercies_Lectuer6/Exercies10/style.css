@@ -1,0 +1,25 @@
+/* Exercies 10  */
+.navbar{
+    list-style-type: none;
+    padding: 0;
+}
+.navbar li{
+    display: inline-block;
+    margin-right: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+/* Exercies 11  */
+a:hover{
+    color: red;
+    font-size: 35px;
+    border: 2px solid green;
+    border-radius: 20px;
+}
